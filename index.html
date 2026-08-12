@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>สุขสันต์วันแม่ 💐 | การ์ดจากลูก</title>
+<meta name="description" content="การ์ดวันแม่ดิจิทัล ทำด้วยความรักเพื่อแม่ที่รัก 💗" />
+<meta name="theme-color" content="#ffe3ec" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;600;700&family=Itim&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💐</text></svg>" />
+</head>
+<body>
+
+<!-- ชั้นเอฟเฟกต์: กลีบดอกไม้ / หัวใจ / ดาว ลอย -->
+<canvas id="fxCanvas" aria-hidden="true"></canvas>
+
+<!-- ปุ่มเปิด/ปิดเพลง -->
+<button id="musicBtn" class="music-btn" type="button" aria-pressed="false" aria-label="เปิดเพลงประกอบ">
+  <span class="music-icon" aria-hidden="true">🎵</span>
+  <span class="music-label">เปิดเพลง</span>
+</button>
+
+<main id="stage">
+
+  <!-- ══════════ หน้าแรก ══════════ -->
+  <section id="hero" class="screen is-active" aria-label="หน้าแรก">
+    <div class="hero-inner glass">
+
+      <div class="hero-art">
+        <div class="wreath" aria-hidden="true">
+          <svg viewBox="0 0 220 220" class="wreath-svg">
+            <defs>
+              <g id="jasmine">
+                <circle cx="0" cy="-7" r="5.4" fill="#fffdf7"/>
+                <circle cx="6.7" cy="-2.2" r="5.4" fill="#fffdf7"/>
+                <circle cx="4.1" cy="5.7" r="5.4" fill="#fffdf7"/>
+                <circle cx="-4.1" cy="5.7" r="5.4" fill="#fffdf7"/>
+                <circle cx="-6.7" cy="-2.2" r="5.4" fill="#fffdf7"/>
+                <circle cx="0" cy="0" r="2.6" fill="#ffe6a8"/>
+              </g>
+            </defs>
+            <circle cx="110" cy="110" r="96" fill="none" stroke="#ffd6e4" stroke-width="2" stroke-dasharray="4 9" opacity=".8"/>
+            <g class="wreath-ring">
+              <use href="#jasmine" x="110" y="14"/>
+              <use href="#jasmine" x="178" y="42"/>
+              <use href="#jasmine" x="206" y="110"/>
+              <use href="#jasmine" x="178" y="178"/>
+              <use href="#jasmine" x="110" y="206"/>
+              <use href="#jasmine" x="42" y="178"/>
+              <use href="#jasmine" x="14" y="110"/>
+              <use href="#jasmine" x="42" y="42"/>
+            </g>
+          </svg>
+        </div>
+        <div class="hero-photo">
+          <img src="pic/2.jpg" alt="รูปคุณแม่" width="720" height="716" fetchpriority="high" decoding="async" />
+        </div>
+        <span class="art-sparkle s1" aria-hidden="true">✨</span>
+        <span class="art-sparkle s2" aria-hidden="true">💗</span>
+        <span class="art-sparkle s3" aria-hidden="true">🌷</span>
+      </div>
+
+      <p class="hero-eyebrow">12 สิงหาคม · วันแม่แห่งชาติ</p>
+      <h1 class="hero-title" id="heroTitle"></h1>
+      <p class="hero-sub" id="heroSub"></p>
+
+      <!-- ภาพประกอบแม่กับลูก สไตล์น่ารัก -->
+      <div class="cuddle" aria-label="ภาพประกอบคุณแม่กับลูก" role="img">
+        <svg viewBox="0 0 200 120" class="cuddle-svg">
+          <ellipse cx="100" cy="112" rx="66" ry="7" fill="#ffd9e6" opacity=".55"/>
+          <!-- แม่ -->
+          <path d="M64 112c0-24 10-38 26-38s26 14 26 38z" fill="#ffb3cd"/>
+          <path d="M72 78c-6-6-8-16-8-24 0-14 11-24 26-24s26 10 26 24c0 8-2 18-8 24z" fill="#ffc9dc" opacity=".0"/>
+          <circle cx="90" cy="52" r="19" fill="#ffe0c9"/>
+          <path d="M71 50c0-13 8-22 19-22s19 9 19 22c0-8-8-11-19-11S71 42 71 50z" fill="#6b4a3f"/>
+          <circle cx="108" cy="40" r="7" fill="#6b4a3f"/>
+          <circle cx="84" cy="53" r="1.9" fill="#5b4038"/>
+          <circle cx="96" cy="53" r="1.9" fill="#5b4038"/>
+          <path d="M86 60q4 4 8 0" stroke="#d98098" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+          <circle cx="78" cy="59" r="3.2" fill="#ffc0cf" opacity=".8"/>
+          <circle cx="102" cy="59" r="3.2" fill="#ffc0cf" opacity=".8"/>
+          <!-- ลูก -->
+          <path d="M108 112c0-17 7-27 18-27s18 10 18 27z" fill="#bfe3ff"/>
+          <circle cx="126" cy="79" r="14" fill="#ffe6d3"/>
+          <path d="M112 78c0-10 6-16 14-16s14 6 14 16c0-6-6-8-14-8s-14 2-14 8z" fill="#8a5c46"/>
+          <circle cx="121" cy="80" r="1.6" fill="#5b4038"/>
+          <circle cx="131" cy="80" r="1.6" fill="#5b4038"/>
+          <path d="M122 86q4 3.5 8 0" stroke="#d98098" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+          <!-- แขนกอด -->
+          <path d="M104 92q16 6 30 2" stroke="#ffb3cd" stroke-width="9" fill="none" stroke-linecap="round"/>
+          <!-- หัวใจ -->
+          <path class="cuddle-heart" d="M158 44c0-5 4-8 8-8 3 0 5 1 6 3 1-2 3-3 6-3 4 0 8 3 8 8 0 8-9 13-14 17-5-4-14-9-14-17z" fill="#ff8fb1"/>
+        </svg>
+      </div>
+
+      <button id="openBtn" class="btn btn-primary" type="button"></button>
+      <p class="hero-hint">แตะที่ไหนก็ได้ เพื่อโปรยหัวใจให้แม่ 💞</p>
+    </div>
+  </section>
+
+  <!-- ══════════ ฉากเปิดซองจดหมาย ══════════ -->
+  <div id="envScene" class="env-scene" aria-hidden="true">
+    <div class="envelope" id="envelope">
+      <div class="env-letter"><span>💌</span></div>
+      <div class="env-back"></div>
+      <div class="env-front"></div>
+      <div class="env-flap"></div>
+      <div class="env-seal">💗</div>
+    </div>
+  </div>
+
+  <!-- ══════════ เนื้อหาการ์ด ══════════ -->
+  <section id="card" class="screen" aria-label="เนื้อหาการ์ด">
+    <article class="paper">
+      <div class="paper-tape" aria-hidden="true"></div>
+
+      <div class="paper-head">
+        <span class="paper-flower" aria-hidden="true">🌼</span>
+        <h2 class="letter-salutation" id="letterSalutation"></h2>
+      </div>
+
+      <div class="letter-body" id="letterBody"></div>
+
+      <p class="letter-sign" id="letterSign"></p>
+
+      <div class="polaroids" id="polaroids"></div>
+
+      <div class="card-actions">
+        <button id="hugBtn" class="btn btn-primary" type="button">กอดแม่ 🤗</button>
+        <button id="replayBtn" class="btn btn-ghost" type="button">ดูอีกครั้ง 🔁</button>
+      </div>
+
+      <p class="paper-footer">ทำด้วยความรัก · จากลูกถึงแม่ 💗</p>
+    </article>
+  </section>
+
+</main>
+
+<!-- ข้อความ "ส่งกอดให้แม่หนึ่งที" -->
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>
